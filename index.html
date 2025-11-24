@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Materiais para Simulado SAEP</title>
-    <!-- Carrega o Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Configuração do Tailwind para usar a fonte Inter e cores personalizadas -->
     <script>
         tailwind.config = {
             theme: {
@@ -23,7 +21,6 @@
             }
         }
     </script>
-    <!-- Carrega Lucide Icons para ícones visuais -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         /* Define a fonte Inter para todo o corpo e garante que a página ocupe a altura total */
@@ -40,7 +37,6 @@
 
     <div class="w-full max-w-4xl bg-white shadow-2xl rounded-xl p-8 md:p-12 transition-all duration-300">
 
-        <!-- Header -->
         <header class="text-center mb-10 border-b-2 border-senai-blue pb-4">
             <h1 class="text-3xl md:text-4xl font-extrabold text-gray-800 tracking-tight">
                 Simulado Prova Prática SAEP
@@ -50,7 +46,6 @@
             </p>
         </header>
 
-        <!-- Seção de Documentos -->
         <section class="mb-10">
             <h2 class="text-2xl font-bold text-gray-700 mb-6 flex items-center">
                 <i data-lucide="file-text" class="icon-size text-senai-blue mr-3"></i>
@@ -58,48 +53,55 @@
             </h2>
             
             <div class="space-y-4">
-                <!-- Link 1: Requisitos -->
+                <a href="Simulado_da_Pratica_SAEP_Versao_2025.pdf" download class="flex items-center justify-between p-4 bg-white border-l-4 border-l-senai-blue border-t border-r border-b border-gray-200 rounded-r-lg shadow-sm hover:shadow-lg transition duration-200 group">
+                    <div class="flex items-center">
+                        <i data-lucide="book-open" class="icon-size text-senai-blue group-hover:text-senai-dark transition mr-4"></i>
+                        <div>
+                            <p class="text-lg font-bold text-gray-800">Simulado da Prática SAEP</p>
+                            <span class="text-sm text-senai-blue font-medium">Formato: PDF | Arquivo da Prova</span>
+                        </div>
+                    </div>
+                    <i data-lucide="download" class="icon-size text-senai-blue group-hover:text-senai-dark transition"></i>
+                </a>
+
                 <a href="Lista_Requisitos_Funcionais__e_nao_funcionais.docx" download class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:shadow-lg transition duration-200 group">
                     <div class="flex items-center">
-                        <i data-lucide="file-text" class="icon-size text-senai-blue group-hover:text-senai-dark transition mr-4"></i>
+                        <i data-lucide="list-checks" class="icon-size text-gray-500 group-hover:text-senai-blue transition mr-4"></i>
                         <div>
                             <p class="text-lg font-semibold text-gray-800">Lista de Requisitos Funcionais e Não Funcionais</p>
-                            <span class="text-sm text-gray-500">Formato: DOCX | Clique para baixar o arquivo</span>
+                            <span class="text-sm text-gray-500">Formato: DOCX</span>
                         </div>
                     </div>
-                    <i data-lucide="download" class="icon-size text-senai-blue group-hover:text-senai-dark transition"></i>
+                    <i data-lucide="download" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
                 </a>
 
-                <!-- Link 2: Casos de Teste -->
                 <a href="Modelo_Casos_de_Teste.docx" download class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:shadow-lg transition duration-200 group">
                     <div class="flex items-center">
-                        <i data-lucide="clipboard-list" class="icon-size text-senai-blue group-hover:text-senai-dark transition mr-4"></i>
+                        <i data-lucide="clipboard-list" class="icon-size text-gray-500 group-hover:text-senai-blue transition mr-4"></i>
                         <div>
                             <p class="text-lg font-semibold text-gray-800">Modelo de Casos de Teste</p>
-                            <span class="text-sm text-gray-500">Formato: DOCX | Clique para baixar o arquivo</span>
+                            <span class="text-sm text-gray-500">Formato: DOCX</span>
                         </div>
                     </div>
-                    <i data-lucide="download" class="icon-size text-senai-blue group-hover:text-senai-dark transition"></i>
+                    <i data-lucide="download" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
                 </a>
 
-                <!-- Link 3: Infraestrutura -->
                 <a href="Lista_de_requisitos_de_infraestrutura.docx" download class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:shadow-lg transition duration-200 group">
                     <div class="flex items-center">
-                        <i data-lucide="server" class="icon-size text-senai-blue group-hover:text-senai-dark transition mr-4"></i>
+                        <i data-lucide="server" class="icon-size text-gray-500 group-hover:text-senai-blue transition mr-4"></i>
                         <div>
                             <p class="text-lg font-semibold text-gray-800">Lista de Requisitos de Infraestrutura</p>
-                            <span class="text-sm text-gray-500">Formato: DOCX | Clique para baixar o arquivo</span>
+                            <span class="text-sm text-gray-500">Formato: DOCX</span>
                         </div>
                     </div>
-                    <i data-lucide="download" class="icon-size text-senai-blue group-hover:text-senai-dark transition"></i>
+                    <i data-lucide="download" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
                 </a>
             </div>
         </section>
 
-        <!-- Seção do Código Base -->
-        <section>
+        <section class="mb-10">
             <h2 class="text-2xl font-bold text-gray-700 mb-6 flex items-center">
-                <i data-lucide="code" class="icon-size text-senai-blue mr-3"></i>
+                <i data-lucide="code-2" class="icon-size text-senai-blue mr-3"></i>
                 Código Base Fullstack (Git Clone)
             </h2>
             
@@ -119,7 +121,55 @@
             <p id="copy-message" class="text-sm mt-2 text-green-600 font-medium opacity-0 transition-opacity duration-300"></p>
         </section>
         
-        <!-- O bloco de mensagem de download simulado foi removido, pois os links agora são diretos. -->
+        <section>
+            <h2 class="text-2xl font-bold text-gray-700 mb-6 flex items-center">
+                <i data-lucide="github" class="icon-size text-senai-blue mr-3"></i>
+                Exemplos de Referência (GitHub)
+            </h2>
+            
+            <div class="grid gap-4 md:grid-cols-1">
+                
+                <a href="https://github.com/fabiooliveirabr/app_crud_completo" target="_blank" class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:border-senai-blue hover:shadow-md transition duration-200 group">
+                    <div class="flex items-center">
+                        <div class="bg-blue-50 p-2 rounded-full mr-4">
+                            <i data-lucide="smartphone" class="icon-size text-senai-blue"></i>
+                        </div>
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800 group-hover:text-senai-blue transition">App React Native (CRUD)</p>
+                            <span class="text-sm text-gray-500">Repositório Completo</span>
+                        </div>
+                    </div>
+                    <i data-lucide="external-link" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
+                </a>
+
+                <a href="https://github.com/fabiooliveira-senai/projeto_fullstack" target="_blank" class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:border-senai-blue hover:shadow-md transition duration-200 group">
+                    <div class="flex items-center">
+                        <div class="bg-blue-50 p-2 rounded-full mr-4">
+                            <i data-lucide="monitor" class="icon-size text-senai-blue"></i>
+                        </div>
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800 group-hover:text-senai-blue transition">Aplicação Web (CRUD)</p>
+                            <span class="text-sm text-gray-500">Repositório Completo</span>
+                        </div>
+                    </div>
+                    <i data-lucide="external-link" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
+                </a>
+
+                <a href="https://github.com/fabiooliveira-senai/backend" target="_blank" class="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:border-senai-blue hover:shadow-md transition duration-200 group">
+                    <div class="flex items-center">
+                        <div class="bg-blue-50 p-2 rounded-full mr-4">
+                            <i data-lucide="database" class="icon-size text-senai-blue"></i>
+                        </div>
+                        <div>
+                            <p class="text-lg font-semibold text-gray-800 group-hover:text-senai-blue transition">Backend API</p>
+                            <span class="text-sm text-gray-500">Repositório Completo</span>
+                        </div>
+                    </div>
+                    <i data-lucide="external-link" class="icon-size text-gray-400 group-hover:text-senai-blue transition"></i>
+                </a>
+
+            </div>
+        </section>
 
     </div>
 
@@ -131,13 +181,12 @@
 
         const copyMessage = document.getElementById('copy-message');
         const copyButton = document.getElementById('copy-button');
-        // As variáveis messageBox e messageText e as funções showDownloadMessage e hideMessage foram removidas.
 
         /**
          * Copia o comando git clone para a área de transferência.
          */
         function copyToClipboard() {
-            const commandText = document.getElementById('git-command').innerText;
+            const commandText = document.getElementById('git-command').innerText.trim();
 
             // Usa document.execCommand('copy') como fallback para garantir a compatibilidade em iframes
             const tempInput = document.createElement('textarea');
@@ -149,32 +198,26 @@
                 const successful = document.execCommand('copy');
                 if (successful) {
                     copyMessage.textContent = 'Comando copiado para a área de transferência!';
-                    copyMessage.classList.remove('opacity-0', 'text-red-500'); // Remove potential red color
+                    copyMessage.classList.remove('opacity-0', 'text-red-500'); 
                     copyMessage.classList.add('opacity-100', 'text-green-600');
                     
                     // Altera o texto do botão brevemente
                     copyButton.innerHTML = `<i data-lucide="check" class="icon-size mr-2"></i> Copiado!`;
-                    lucide.createIcons(); // Re-renderiza o ícone
+                    lucide.createIcons(); 
                     
                     setTimeout(() => {
                         copyMessage.classList.remove('opacity-100');
                         copyMessage.classList.add('opacity-0');
                         copyButton.innerHTML = `<i data-lucide="copy" class="icon-size mr-2"></i> Copiar`;
-                        lucide.createIcons(); // Re-renderiza o ícone
+                        lucide.createIcons(); 
                     }, 2000);
                 } else {
-                     copyMessage.textContent = 'Falha ao copiar. Tente selecionar o texto manualmente.';
-                     copyMessage.classList.remove('opacity-0', 'text-green-600'); // Remove potential green color
-                     copyMessage.classList.add('opacity-100', 'text-red-500');
-                     setTimeout(() => {
-                        copyMessage.classList.remove('opacity-100');
-                        copyMessage.classList.add('opacity-0');
-                    }, 3000);
+                     throw new Error("Falha no execCommand");
                 }
             } catch (err) {
                 console.error('Erro ao tentar copiar:', err);
                  copyMessage.textContent = 'Falha ao copiar. Tente selecionar o texto manualmente.';
-                 copyMessage.classList.remove('opacity-0', 'text-green-600'); // Remove potential green color
+                 copyMessage.classList.remove('opacity-0', 'text-green-600'); 
                  copyMessage.classList.add('opacity-100', 'text-red-500');
                  setTimeout(() => {
                     copyMessage.classList.remove('opacity-100');
